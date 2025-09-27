@@ -45,6 +45,7 @@ services:
     volumes:
       - ./dags:/opt/airflow/dags
       - ./scripts:/opt/airflow/scripts
+      - ./data:/opt/airflow/data
       - ./logs:/opt/airflow/logs
     networks:
       - weather_net
